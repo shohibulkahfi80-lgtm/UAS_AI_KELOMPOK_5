@@ -1,1 +1,0 @@
-# UAS_AI_KELOMPOK_5
